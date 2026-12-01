@@ -32,8 +32,8 @@ Chatham              1  Well 12     June 2026           8.9
 -----------------------------------------------------------
 Total flagged readings: 6
 
-Can't tell: 1  # <5.0 means the lab's detection limit was above 4.0 ppt, so the program can't tell whether the sample passed
-  Well 7, Johnston, <5.0
+Can't tell: 1             # <5.0 means the lab's detection limit was above 4.0 ppt
+  Well 7, Johnston, <5.0  # so the program can't tell whether the sample passed
 Skipped (non-PFOA): 1
 Rejects: 2
   Plant B, New Hanover: Blank concentration
