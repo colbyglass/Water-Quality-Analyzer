@@ -64,4 +64,10 @@ Water-Quality-Analyzer/
 
 ## Status
 
-In progress.
+In progress. Planned features to add:
+- A dict of thresholds per contaminant
+- Mixed units: add a units column with ppt and ppb, and convert everything to ppt
+- argparse for filename and threshold from the command line
+- Save the report as a CSV
+- Format and find the latest sample for each site
+- Detail view in the report: list every flagged reading under its county
