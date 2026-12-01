@@ -1,0 +1,16 @@
+site,county,date,contaminant,concentration
+Well 3,Wake,2026-01-14,PFOA,6.2
+Well 3,wake,2026-04-15,PFOA,5.8
+Well 3,WAKE ,2026-07-16,PFOA,4.1
+Plant A,Durham,2026-01-20,PFOA,1.9
+Plant A,Durham,2026-04-21,PFOA,ND
+Well 7,Johnston,2026-02-03,PFOA,<2.0
+Well 7,Johnston,2026-05-04,PFOA,<5.0
+Plant B,New Hanover,2026-01-28,PFOA,47.5
+Plant B,New Hanover,2026-04-29,PFOA,
+Plant B,New Hanover,2026-07-30,PFOA,4.0
+Well 12,Chatham,2026-03-10,PFOA,3.6
+Well 12,Chatham,June 2026,PFOA,8.9
+Plant C,Brunswick,2026-02-11,PFOS,9.3
+Plant C,Brunswick,2026-02-11,PFOA,12.4
+Well 9,Harnett,2026-03-18,PFOA
