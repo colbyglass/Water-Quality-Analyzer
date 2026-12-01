@@ -56,19 +56,25 @@ def group_by_county(flagged: list) -> dict:
     return dict(county_dict)
 
 
-def report(grouped_counties: dict, cant_tell: list, skipped: list, rejects: list, cleaned: list, row_count: int):
+def report(grouped_counties: dict, cant_tell: list, skipped: list, rejects: list, cleaned: list, row_count: int) -> None:
     ranked_counties = sorted(grouped_counties.items(), key=lambda pair: (len(pair[1]), max(row['concentration'] for row in pair[1])), reverse=True)
+
     # Headers
     print(f"{'County':<12}  {'Readings':>8}  {'Site':<10}  {'Date':<12}  {'Max (ppt)':>9}")
+
     # Separator
     print(f"{'':-<59}")
+    
+    # Prints one summary row per county. Then labels the line it’s attached to
     for county, rows in ranked_counties:
         worst = max(rows, key=lambda row: row["concentration"])
-        # Prints one summary row per county. Then it labels the line it’s attached to
         print(f"{county:<12}  {len(rows):>8}  {worst['site']:<10}  {worst['date']:<12}  {worst['concentration']:>9.1f}")
+
     # Separator
     print(f"{'':-<59}")
+
     print(f"Total flagged readings: {sum(len(rows) for rows in grouped_counties.values())}\n")
+
     # Footer
     print(f"Can't tell: {len(cant_tell)}")
     for row in cant_tell:
@@ -100,7 +106,7 @@ def load_and_sort_rows(filename: str) -> tuple:
 
 
 def main():
-    filename = "test_samples.csv"
+    filename = "data_samples.csv"
     threshold: float = 4.0
 
     rejects, skipped, cleaned, row_count = load_and_sort_rows(filename)
